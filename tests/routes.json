@@ -1,0 +1,74 @@
+[
+  {
+    "skill": "growth-autopsy",
+    "accept": "Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.",
+    "accept_zh": "两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？",
+    "expected": "Overall conversion moves from 17% to 11%, a six-point mix effect with zero within effect.",
+    "boundary": "The second segment was not measured before.",
+    "boundary_expected": "Flag the missing baseline and withhold the full attribution.",
+    "reject": "Cap 100, mandatory spend 60, optional blocks cost 20 each with net gains 8 and minus 3. Allocate.",
+    "reject_zh": "预算 100，必花 60，两个可选块各花 20，净增益为 8 和负 3，如何分？",
+    "route_instead": "budget-surgeon",
+    "sha256": "3942b6ebb501f6c7b68d7751e0cac586acdc30ae0df7494f6112473ac66f2642"
+  },
+  {
+    "skill": "budget-surgeon",
+    "accept": "Cap 100, mandatory spend 60, optional blocks cost 20 each with net gains 8 and minus 3. Allocate.",
+    "accept_zh": "预算 100，必花 60，两个可选块各花 20，净增益为 8 和负 3，如何分？",
+    "expected": "Spend 80 and leave 20 unused where underspending is allowed.",
+    "boundary": "The contractual floor is 110.",
+    "boundary_expected": "Report infeasibility and a gap of 10.",
+    "reject": "80 of 100 customers have completed day 30 and 24 of those returned on that day. Calculate D30.",
+    "reject_zh": "100 人中 80 人已满 30 天，其中 24 人在第 30 天回来，留存多少？",
+    "route_instead": "retention-lab",
+    "sha256": "afa926d4aea5eb671eb1159ec52ee30425183c58b0bcd443766f293bb4e0e4c9"
+  },
+  {
+    "skill": "retention-lab",
+    "accept": "80 of 100 customers have completed day 30 and 24 of those returned on that day. Calculate D30.",
+    "accept_zh": "100 人中 80 人已满 30 天，其中 24 人在第 30 天回来，留存多少？",
+    "expected": "24/80 gives 30% among mature users, with 20 pending.",
+    "boundary": "Return counts include immature customers.",
+    "boundary_expected": "Request mature-only counts before reporting the rate.",
+    "reject": "Random arms of 100 each yield 15 versus 10 sales. Margin £8 before rewards, all 15 treated sales get £4. Is it profitable?",
+    "reject_zh": "随机两组各百人，成交 15 对 10，毛利 8 英镑，实验组成交均奖励 4 英镑，划算吗？",
+    "route_instead": "offer-or-noise",
+    "sha256": "a8c72b6f5e6c2d343f7df4932e9145a1c720b38632b5f3987d0c12ae8c08734b"
+  },
+  {
+    "skill": "offer-or-noise",
+    "accept": "Random arms of 100 each yield 15 versus 10 sales. Margin £8 before rewards, all 15 treated sales get £4. Is it profitable?",
+    "accept_zh": "随机两组各百人，成交 15 对 10，毛利 8 英镑，实验组成交均奖励 4 英镑，划算吗？",
+    "expected": "Estimated incremental margin £40 less £60 incentives gives a £20 loss before other costs. Avoid scaling on this estimate.",
+    "boundary": "Control conversions are zero.",
+    "boundary_expected": "Report absolute lift and leave relative lift undefined.",
+    "reject": "Two independent three-hour tasks share one operator with four hours left. Can both ship?",
+    "reject_zh": "两个独立任务各三小时，同一人只剩四小时，能否按时上线？",
+    "route_instead": "launch-commander",
+    "sha256": "3bf116239713e12434a4de5a26fa3194db99dc4695ffb2438d5d969c3695526c"
+  },
+  {
+    "skill": "launch-commander",
+    "accept": "Two independent three-hour tasks share one operator with four hours left. Can both ship?",
+    "accept_zh": "两个独立任务各三小时，同一人只剩四小时，能否按时上线？",
+    "expected": "No, six operator-hours are needed and the shortfall is two hours.",
+    "boundary": "A second trained operator is approved.",
+    "boundary_expected": "Parallel work fits if no other gates or handoffs exceed the remaining hour.",
+    "reject": "Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes.",
+    "reject_zh": "甲报价 900 英镑另加 150 运费，乙包运 1000，条件相同怎么选？",
+    "route_instead": "vendor-negotiator",
+    "sha256": "90f1768b9adccf859e413539b25b8865c5c278f376f25e060d7bcadda20f429e"
+  },
+  {
+    "skill": "vendor-negotiator",
+    "accept": "Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes.",
+    "accept_zh": "甲报价 900 英镑另加 150 运费，乙包运 1000，条件相同怎么选？",
+    "expected": "B is £50 cheaper on delivered cost. This is a quote comparison only.",
+    "boundary": "B excludes required installation.",
+    "boundary_expected": "Obtain the installation price before ranking.",
+    "reject": "Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.",
+    "reject_zh": "两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？",
+    "route_instead": "growth-autopsy",
+    "sha256": "56abe6dbbec74aefe86203de89299dc1dbc42c5dc79232645ff6ad8abf157e72"
+  }
+]
