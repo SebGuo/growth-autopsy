@@ -19,6 +19,14 @@ Overall conversion moves from 17% to 11%, a six-point mix effect with zero withi
 | [launch-commander](skills/launch-commander/SKILL.md) | Two independent three-hour tasks share one operator with four hours left. Can both ship? |
 | [vendor-negotiator](skills/vendor-negotiator/SKILL.md) | Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes. |
 
+## Optional workflow for repeat use
+
+[Try the free conversion calculator](https://sebguo.github.io/agent-skills/#conversion-drop). For recurring reports, the paid edition accepts a CSV of matched segments and produces a local breakdown.
+
+[Separate audience mix from conversion changes in a CSV · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=growthautopsy)
+
+I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+
 ## Install one skill
 
 ```sh
