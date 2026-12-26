@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+> [!TIP]
+> **[Try the free calculator](https://sebguo.github.io/agent-skills/#conversion-drop)**  
+> Separate traffic mix from conversion changes by segment  
+> **[View Growth Autopsy Pro · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_0)**
+
 > Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.
 
 Overall conversion moves from 17% to 11%, a six-point mix effect with zero within effect.
@@ -19,13 +24,7 @@ Overall conversion moves from 17% to 11%, a six-point mix effect with zero withi
 | [launch-commander](skills/launch-commander/SKILL.md) | Two independent three-hour tasks share one operator with four hours left. Can both ship? |
 | [vendor-negotiator](skills/vendor-negotiator/SKILL.md) | Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes. |
 
-## Optional workflow for repeat use
-
-[Try the free conversion calculator](https://sebguo.github.io/agent-skills/#conversion-drop). For recurring reports, the paid edition accepts a CSV of matched segments and produces a local breakdown.
-
-[Separate audience mix from conversion changes in a CSV · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=growthautopsy)
-
-I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+**[Separate traffic mix from conversion changes by segment · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Install one skill
 
