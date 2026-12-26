@@ -49,3 +49,8 @@ No, six operator-hours are needed and the shortfall is two hours.
 B is £50 cheaper on delivered cost. This is a quote comparison only.
 
 **Change one condition** — B excludes required installation. Obtain the installation price before ranking.
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Separate traffic mix from conversion changes by segment  
+> **[View Growth Autopsy Pro · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_example_end)**
