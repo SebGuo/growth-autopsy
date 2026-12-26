@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+<a href="https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-growth-autopsy-pro)**
+
 > [!TIP]
 > **[Try the free calculator](https://sebguo.github.io/agent-skills/#conversion-drop)**  
 > Separate traffic mix from conversion changes by segment  
