@@ -4,6 +4,10 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+<a href="https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-growth-autopsy-pro)**
+
 > [!TIP]
 > **[免费试算](https://sebguo.github.io/agent-skills/#conversion-drop)**  
 > 按客群拆分流量结构和转化率变化  
