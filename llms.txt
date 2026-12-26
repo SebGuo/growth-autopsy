@@ -1,0 +1,24 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Growth Autopsy
+
+- [Examples](https://github.com/SebGuo/growth-autopsy/blob/main/EXAMPLES.md)
+- [growth-autopsy](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/growth-autopsy/SKILL.md): Diagnose a change in conversion or growth using funnel losses and audience mix. Use when aggregate performance drops or segments disagree.
+- [budget-surgeon](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/budget-surgeon/SKILL.md): Allocate a constrained marketing budget using marginal returns. Use for channel spend, contract floors, diminishing returns and downside scenarios.
+- [retention-lab](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/retention-lab/SKILL.md): Build retention cohorts or evaluate customer reactivation using fixed follow-up windows. Use for churn definitions, mature denominators and return behaviour.
+- [offer-or-noise](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/offer-or-noise/SKILL.md): Evaluate whether a promotion creates incremental profit against a control. Use for discounts, reward economics and break-even offer analysis.
+- [launch-commander](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/launch-commander/SKILL.md): Plan a cross-functional launch with dependencies, capacity and rollback gates. Use for launch calendars, readiness reviews and go or no-go calls.
+- [vendor-negotiator](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/vendor-negotiator/SKILL.md): Compare supplier quotations and prepare a negotiation brief. Use for landed cost, conditional concessions and substantiating procurement savings.
