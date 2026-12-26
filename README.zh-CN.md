@@ -4,6 +4,11 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+> [!TIP]
+> **[免费试算](https://sebguo.github.io/agent-skills/#conversion-drop)**  
+> 按客群拆分流量结构和转化率变化  
+> **[查看 Growth Autopsy Pro · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_1)**
+
 > 两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？
 
 Overall conversion moves from 17% to 11%, a six-point mix effect with zero within effect.
