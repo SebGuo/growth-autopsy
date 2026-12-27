@@ -11,7 +11,7 @@
 > [!TIP]
 > **[Try the free calculator](https://sebguo.github.io/agent-skills/#conversion-drop)**  
 > Separate traffic mix from conversion changes by segment  
-> **[View Growth Autopsy Pro · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_0)**
+> **[View Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth1)**
 
 > Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.
 
@@ -28,7 +28,7 @@ Overall conversion moves from 17% to 11%, a six-point mix effect with zero withi
 | [launch-commander](skills/launch-commander/SKILL.md) | Two independent three-hour tasks share one operator with four hours left. Can both ship? |
 | [vendor-negotiator](skills/vendor-negotiator/SKILL.md) | Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes. |
 
-**[Separate traffic mix from conversion changes by segment · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Separate traffic mix from conversion changes by segment · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Install one skill
 
@@ -39,3 +39,5 @@ npx skills add SebGuo/growth-autopsy --skill growth-autopsy
 Replace the slug with any linked name. Alternatively, copy its folder into `.agents/skills/` and start a fresh session with redacted input. Run `python3 tests/check.py` to verify files. Grade agent responses separately.
 
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
