@@ -11,7 +11,7 @@
 > [!TIP]
 > **[免费试算](https://sebguo.github.io/agent-skills/#conversion-drop)**  
 > 按客群拆分流量结构和转化率变化  
-> **[查看 Growth Autopsy Pro · $19.99](https://www.agensi.io/skills/growth-autopsy-pro?utm_source=gh_growthautopsy_1)**
+> **[查看 Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_zh_growth1)**
 
 > 两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？
 
@@ -37,3 +37,5 @@ npx skills add SebGuo/growth-autopsy --skill growth-autopsy
 按上表替换技能名。也可将目标目录复制到项目的 `.agents/skills/`，在新会话中用脱敏数据测试。运行 `python3 tests/check.py` 检查文件，实际回答需单独评测。
 
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
