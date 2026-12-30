@@ -4,14 +4,15 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
-<a href="https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
+<a href="https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthzhicon#demo-growth-autopsy-pro"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
 
-**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-growth-autopsy-pro)**
+**[观看 Growth Autopsy Pro 的 30 秒演示 ↗](https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthzhvideo#demo-growth-autopsy-pro)**
 
 > [!TIP]
-> **[免费试算](https://sebguo.github.io/agent-skills/#conversion-drop)**  
-> 按客群拆分流量结构和转化率变化  
-> **[查看 Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_zh_growth1)**
+> **[免费试算](https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthzhcalc#conversion-drop)**  
+> 拖动滑块，看看仅改变客群占比会怎样影响整体转化率。  
+> **[购买 Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_zh_growth1)**  
+> 用本地 CSV 生成可排序的分析报告。
 
 > 两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？
 
