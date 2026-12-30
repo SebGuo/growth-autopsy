@@ -42,3 +42,7 @@ Replace the slug with any linked name. Alternatively, copy its folder into `.age
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
+
+## License for the free skill
+
+The [free Growth Autopsy instructions](skills/growth-autopsy/SKILL.md) carry the [Mozilla Public License 2.0](skills/growth-autopsy/LICENSE). This grant covers that file only. It does not license Growth Autopsy Pro, other skills, or earlier versions without the notice.

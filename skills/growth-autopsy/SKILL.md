@@ -1,26 +1,40 @@
 ---
 name: growth-autopsy
-description: "Diagnose a change in conversion or growth using funnel losses and audience mix. Use when aggregate performance drops or segments disagree."
+description: "Use when a team wants to explain a shift in signups, purchases or another conversion metric from two periods of grouped totals, or locate a leak between funnel steps."
 ---
 
 # Growth Autopsy
 
-## Verify the signal
+Start with the business question. Which event counts as success, who could complete it, and how long did each cohort have to do so? Work from anonymous totals supplied in the conversation. Do not request customer records or change a live system.
 
-Obtain event definitions, population, dates, source grain and the decision at stake. Check logging changes, deduplication, delayed conversions and exposure windows before diagnosing demand. Use aggregated or redacted data. If snapshots are incomplete, label the missing periods.
+## Check whether the comparison is fair
 
-## Decompose
+Ask for one row per group with eligible users and successful users for each period. Verify that every user belongs to exactly one group per period. Check that the tracking rule, cohort age and inclusion criteria agree. Reject negative counts, successes above the eligible count and duplicate rows. Distinguish an observed zero from an unknown value.
 
-For a nested funnel compute distinct entrants, completed steps, conditional rates and absolute losses. Compare matched periods. For a segmented rate, hold the old segment weights fixed and apply new within-segment rates. Subtract the old aggregate for the within effect, then subtract the fixed-weight rate from the new aggregate for the mix effect. Require consistent exhaustive segments and flag new or absent groups. Show percentage points and reconcile both effects to the total change.
+## Explain a rate change
 
-## Decide what to investigate
+For each period divide total successes by total eligible users. Never average group rates equally unless the groups have equal size. If the user supplies shares and rates instead, require the shares to sum to 100% in each period, allowing only for stated rounding.
 
-Rank hypotheses by recoverable volume, evidence strength and cost of falsification. Return a waterfall table, a measurement caveat and the cheapest test that could rule out the leading cause. Do not claim causation from a before/after comparison. Make no live changes.
+Build a three-column comparison using fractions throughout.
 
-## Worked example
+| Column | Calculation |
+| --- | --- |
+| A · Earlier result | Sum of earlier shares times earlier rates |
+| B · Earlier audience at today's rates | Sum of earlier shares times current rates |
+| C · Current result | Sum of current shares times current rates |
 
-Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.
+Report 100 × (B − A) as the rate contribution and 100 × (C − B) as the audience contribution, both in percentage points. Check their sum against 100 × (C − A) before rounding. This order assigns the interaction to the audience contribution. If a group is missing or has no eligible users in either period, give only supported totals and identify what would be needed for a full split.
 
-Overall conversion moves from 17% to 11%, a six-point mix effect with zero within effect.
+For example, suppose a store receives 100 visits in each week. The two groups go from 60 and 40 visits to 30 and 70. Their purchase rates change from 10% and 5% to 20% and 10%. A is 8%, B is 16% and C is 13%. Higher group rates add 8 points. The shift in visitors costs 3 points. The net gain is 5 points.
 
-**Boundary case** — The second segment was not measured before. Flag the missing baseline and withhold the full attribution.
+## Locate a funnel leak
+
+If step counts are available, first verify that the same people move through successive steps in order. For each transition give the number who left and the fraction who advanced. Mark a rate undefined when nobody entered. Flag increases for investigation before treating them as negative losses.
+
+Finish with one supported observation, one alternative explanation and one check that would distinguish them. Keep causal claims out of a descriptive comparison.
+
+<!-- SPDX-License-Identifier: MPL-2.0
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+-->

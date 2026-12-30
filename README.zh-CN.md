@@ -40,3 +40,7 @@ npx skills add SebGuo/growth-autopsy --skill growth-autopsy
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
+
+## 免费版许可
+
+[Growth Autopsy 免费版说明文件](skills/growth-autopsy/SKILL.md) 采用 [Mozilla Public License 2.0](skills/growth-autopsy/LICENSE)。本次授权仅涵盖该文件，不包括 Growth Autopsy Pro、其他技能或未附许可声明的历史版本。

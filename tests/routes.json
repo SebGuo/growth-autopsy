@@ -9,7 +9,7 @@
     "reject": "Cap 100, mandatory spend 60, optional blocks cost 20 each with net gains 8 and minus 3. Allocate.",
     "reject_zh": "预算 100，必花 60，两个可选块各花 20，净增益为 8 和负 3，如何分？",
     "route_instead": "budget-surgeon",
-    "sha256": "3942b6ebb501f6c7b68d7751e0cac586acdc30ae0df7494f6112473ac66f2642"
+    "sha256": "f302b8229a0ecbeaa25145c51b8b162a949488dc649dccfd2c3f5bda1c1c837f"
   },
   {
     "skill": "budget-surgeon",
