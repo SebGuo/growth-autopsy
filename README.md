@@ -4,14 +4,15 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
-<a href="https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
+<a href="https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthenicon#demo-growth-autopsy-pro"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/growth-autopsy-pro.png" alt="Growth Autopsy Pro" title="Growth Autopsy Pro"></a>
 
-**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-growth-autopsy-pro)**
+**[Watch the 30-second Growth Autopsy Pro demo ↗](https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthenvideo#demo-growth-autopsy-pro)**
 
 > [!TIP]
-> **[Try the free calculator](https://sebguo.github.io/agent-skills/#conversion-drop)**  
-> Separate traffic mix from conversion changes by segment  
-> **[View Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth1)**
+> **[Try the free calculator](https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthencalc#conversion-drop)**  
+> Move the slider to see how traffic mix alone can change conversion.  
+> **[Buy Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth1)**  
+> Generate a sortable report from a local CSV.
 
 > Segment rates stay at 20% and 5%. The first segment falls from 80% to 40% of traffic. Diagnose the drop.
 
@@ -28,7 +29,7 @@ Overall conversion moves from 17% to 11%, a six-point mix effect with zero withi
 | [launch-commander](skills/launch-commander/SKILL.md) | Two independent three-hour tasks share one operator with four hours left. Can both ship? |
 | [vendor-negotiator](skills/vendor-negotiator/SKILL.md) | Quote A is £900 plus £150 delivery. B is £1,000 delivered. Compare identical scopes. |
 
-**[Separate traffic mix from conversion changes by segment · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Buy Growth Autopsy Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_growth_en_growth2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/?utm_source=dir_ghgrowthentools#pro)
 
 ## Install one skill
 
